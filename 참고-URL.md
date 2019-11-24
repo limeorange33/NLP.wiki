@@ -1,0 +1,7 @@
+참고 URL :
+
+1) Word2Vec : 벡터 사용 방법(https://github.com/mmihaltz/word2vec-GoogleNews-vectors)
+https://m.blog.naver.com/PostView.nhn?blogId=wideeyed&logNo=221349385092&proxyReferer=https%3A%2F%2Fwww.google.com%2F
+1안) 자신의 문장으로 단어별 벡터를 생성한다.
+2안) 미리 트레이닝된 모델의 벡터를 이용한다.
+3안) 자신 단어별 벡터와 미리 트레이닝 모델의 벡터를 교차하여 이용한다.
