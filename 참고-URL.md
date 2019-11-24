@@ -9,3 +9,4 @@ https://m.blog.naver.com/PostView.nhn?blogId=wideeyed&logNo=221349385092&proxyRe
 ## 99. 기타
 ### 2) 문서내 문장 추출 간단한 정규 표현식
 https://ohgyun.com/781
+https://codeday.me/ko/qa/20190703/957076.html
