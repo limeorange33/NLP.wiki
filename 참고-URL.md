@@ -11,3 +11,6 @@ https://m.blog.naver.com/PostView.nhn?blogId=wideeyed&logNo=221349385092&proxyRe
 * https://ohgyun.com/781
 * https://codeday.me/ko/qa/20190703/957076.html
 * https://codeday.me/ko/qa/20190428/397463.html
+
+### 2) 명사 추출해서 빈도 계산하기 예제
+* http://blog.frec.kr/2017/12/python-konlpy.html
