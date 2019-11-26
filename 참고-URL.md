@@ -6,6 +6,10 @@ https://m.blog.naver.com/PostView.nhn?blogId=wideeyed&logNo=221349385092&proxyRe
 * 2안) 미리 트레이닝된 모델의 벡터를 이용한다.
 * 3안) 자신 단어별 벡터와 미리 트레이닝 모델의 벡터를 교차하여 이용한다.
 
+## 2. BERT
+### 1) korean BERT
+https://github.com/yeontaek/BERT-Korean-Model
+
 ## 99. 기타
 ### 1) 문서내 문장 추출 간단한 정규 표현식
 * https://ohgyun.com/781
